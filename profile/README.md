@@ -2,15 +2,17 @@
 
 **Software built to be relied on.**
 
-Omsome is a software company headquartered in Dubai, with engineering teams in Lahore and Ho Chi Minh City, building software products for developers and AI teams and taking on a handful of outside engineering engagements each year.
+We make our own software products, and help engineering teams design, ship, and modernize theirs.
+
+> *Good software extends your reach. It never takes away your control.*
 
 ## Products
 
 | Product | What it does | Links |
 |---|---|---|
-| [**Limitry**](https://limitry.com) | Spend caps, approval workflows, and policy guardrails for AI agents and automated tools. | [Website](https://limitry.com) · [Docs](https://limitry.com/docs/) · [GitHub](https://github.com/limitry) · [X](https://x.com/limitryhq) |
-| [**Reminix**](https://reminix.com) | Shared project memory, structured state, and Remote MCP workspaces across ChatGPT, Claude, and Gemini. | [Website](https://reminix.com) · [Docs](https://reminix.com/docs/) · [GitHub](https://github.com/reminixhq) · [X](https://x.com/reminixhq) |
-| [**Runside**](https://runside.dev) | Local-first dev server control plane and E2EE companion for macOS, Windows, Linux, and mobile. | [Website](https://runside.dev) · [Docs](https://runside.dev/docs/) · [GitHub](https://github.com/runside-dev) · [X](https://x.com/runsidedev) |
+| [**Runside**](https://runside.dev) | Keep an eye on your computers from anywhere. No terminal, no SSH. Inspect running dev servers, listening ports, live system load, containers, databases, and simulators across desktop, web, and mobile. | [Website](https://runside.dev) · [Docs](https://runside.dev/docs/) · [GitHub](https://github.com/runside-dev) · [X](https://x.com/runsidedev) |
+| [**Limitry**](https://limitry.com) | Make your API and MCP safe for AI agents. An embeddable, white-label guardrail, circuit-breaker, and human-approval layer for SaaS apps, APIs, and MCP servers. | [Website](https://limitry.com) · [Docs](https://limitry.com/docs/) · [GitHub](https://github.com/limitry) · [X](https://x.com/limitryhq) |
+| [**Reminix**](https://reminix.com) | One shared home for your projects across ChatGPT, Claude, and Gemini. Keep project status, pinned facts, decisions, docs, and working rules synced across web, mobile, and Remote MCP. | [Website](https://reminix.com) · [Docs](https://reminix.com/docs/) · [GitHub](https://github.com/reminixhq) · [X](https://x.com/reminixhq) |
 
 ## Links
 
