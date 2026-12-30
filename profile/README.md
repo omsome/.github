@@ -1,6 +1,6 @@
 # Omsome
 
-Software for real work. Omsome builds its own products and helps engineering teams ship new software and modernize existing systems. Each product maintains its own dedicated GitHub organization for public repositories, SDKs, CLIs, and issue tracking.
+Software for real work. Omsome builds software products for developers and modern teams. Each product maintains its own dedicated GitHub organization for public repositories, SDKs, CLIs, and issue tracking.
 
 ## Products
 
