@@ -27,5 +27,6 @@ Software for real work. Omsome builds software products for developers and moder
 - **Website:** [omsome.com](https://omsome.com)
 - **X:** [@omsomehq](https://x.com/omsomehq)
 - **LinkedIn:** [linkedin.com/company/omsome](https://www.linkedin.com/company/omsome)
+- **YouTube:** [@omsomehq](https://www.youtube.com/@omsomehq)
 - **Contact:** [contact@omsome.com](mailto:contact@omsome.com)
 - **Security:** See [SECURITY.md](../SECURITY.md) or email [security@omsome.com](mailto:security@omsome.com)
